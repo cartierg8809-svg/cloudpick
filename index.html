@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>구름픽 | 구름이의 강아지 꿀템 모아보기</title>
-  <meta name="description" content="포메라니안 구름이의 일상 &amp; 실사용 강아지 꿀템을 한곳에서 모아 보는 구름픽(@my.cloudpick) 쿠팡 파트너스 링크 모음 페이지입니다.">
+  <meta name="description" content="포메라니안 구름이의 일상 &amp; 실사용 강아지 꿀템을 한곳에서 모아 보는 구름픽(@my.cloudpick) 링크 모음 페이지입니다. 쿠팡 파트너스 및 네이버 쇼핑 커넥트 링크를 포함합니다.">
   <meta name="theme-color" content="#FFF9F2">
   <link rel="icon" href="assets/logo.png">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -85,9 +85,19 @@
       background: rgba(48, 34, 24, .82); color: #fff; font-size: 11px; font-weight: 800; line-height: 1.5;
     }
     .item-info { flex: 1; min-width: 0; }
+    .chip-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 4px; }
     .new-chip {
-      display: inline-block; margin-bottom: 4px; padding: 1px 8px; border-radius: 999px;
+      display: inline-block; padding: 1px 8px; border-radius: 999px;
       background: #FFE7DA; color: #C23A10; font-size: 11px; font-weight: 800; letter-spacing: .02em;
+    }
+    .platform-chip {
+      display: inline-block; padding: 1px 8px; border-radius: 999px;
+      font-size: 11px; font-weight: 800; line-height: 1.5; letter-spacing: 0;
+    }
+    .platform-naver { background: #03C75A; color: #fff; }
+    .platform-coupang {
+      padding: 1px 6px; background: #F4F1ED; color: #7A6858; border: 1px solid #E8DDD0;
+      font-size: 10.5px; line-height: 1.45;
     }
     .item-title { margin: 0; font-size: 16.5px; font-weight: 800; line-height: 1.32; letter-spacing: -0.02em; color: var(--ink); word-break: keep-all; }
     .item-sub { margin: 3px 0 0; font-size: 12px; color: #7F6D5F; font-weight: 500; line-height: 1.4; word-break: keep-all; }
@@ -98,6 +108,7 @@
       color: #fff; font-size: 15px; font-weight: 800; letter-spacing: -0.01em;
       box-shadow: 0 5px 12px rgba(198, 55, 14, .24);
     }
+    .cta-naver { background: linear-gradient(135deg, #04C15A 0%, #02A94C 100%); box-shadow: 0 5px 12px rgba(2, 169, 76, .24); }
     .cta svg { width: 15px; height: 15px; }
 
     /* ── 하단 SNS ── */
@@ -120,7 +131,11 @@
     .ico-th { background: #161616; font-size: 13px; }
     .ico-fb { background: #1877F2; font-family: Georgia, "Times New Roman", serif; font-size: 13px; }
     .ico-tt { background: #161616; font-size: 13px; }
-    .foot-note { margin: 16px 0 0; font-size: 11.5px; color: #82715F; line-height: 1.6; word-break: keep-all; }
+    .foot-disclosure {
+      margin: 16px 0 0; padding: 8px 10px; border-radius: 12px; background: #FFF4D9; border: 1px solid #F4DBA8;
+      font-size: 11.5px; color: #6E4B16; font-weight: 600; line-height: 1.5; word-break: keep-all;
+    }
+    .foot-note { margin: 8px 0 0; font-size: 11.5px; color: #82715F; line-height: 1.6; word-break: keep-all; }
   </style>
   <!-- ── 상품 목록 데이터 (매일 여기만 고치면 됩니다) ── -->
   <script>
@@ -129,20 +144,32 @@
        아래 ITEMS 배열의 "맨 위"에 새 항목을 붙여넣으면 페이지 맨 위에
        자동으로 나타나고, NEW 배지도 자동으로 붙습니다.
 
-       예) #05 상품을 추가할 때
+       예) #06 상품을 추가할 때
        {
-         no: "05",
+         no: "06",
          title: "상품 이름",
          sub: "브랜드·옵션 (없으면 빈칸 \"\")",
          desc: "한 줄 설명",
          url: "https://link.coupang.com/a/....",
-         image: "assets/item-05.jpg",   // 사진이 없으면 null
+         image: "assets/item-06.jpg",   // 사진이 없으면 null
          imageAlt: "상품 사진 설명",
-         imageFit: "cover"              // "cover" 또는 "contain" (사진 없을 땐 생략)
+         imageFit: "cover",             // "cover" 또는 "contain" (사진 없을 땐 생략)
+         platform: "coupang"            // "coupang" 또는 "naver" (없으면 coupang)
        },
        이미지 파일은 assets/ 폴더에 넣으면 됩니다.
        ══════════════════════════════════════════════════════════════ */
     const ITEMS = [
+      {
+        no: "05",
+        title: "펫토리아 롤리팝 스팀브러쉬 (원터치)",
+        sub: "30% 할인 15,900원 · 공식몰 ★4.7 (리뷰 391)",
+        desc: "동그란 롤리팝 모양 스팀브러쉬, 빗질하고 원터치로 털 한 장 쏙 분리!",
+        url: "https://naver.me/FHOavghX",
+        image: "assets/item-05.jpg",
+        imageAlt: "펫토리아 롤리팝 스팀브러쉬 제품 사진",
+        imageFit: "contain",
+        platform: "naver"
+      },
       {
         no: "04",
         title: "FELIV 스팀 살균 브러쉬",
@@ -151,7 +178,8 @@
         url: "https://link.coupang.com/a/jEV9oomC16",
         image: "assets/item-04.jpg",
         imageAlt: "FELIV 스팀 살균 브러쉬 화이트 제품 사진",
-        imageFit: "contain"
+        imageFit: "contain",
+        platform: "coupang"
       },
       {
         no: "03",
@@ -161,7 +189,8 @@
         url: "https://link.coupang.com/a/jDuOIR3rqK",
         image: "assets/item-03.png",
         imageAlt: "넥워머 패딩을 입은 포메라니안 구름이",
-        imageFit: "cover"
+        imageFit: "cover",
+        platform: "coupang"
       },
       {
         no: "02",
@@ -169,7 +198,8 @@
         sub: "meijoy",
         desc: "니트·소파에 붙은 포메 털, 한 번 굴리면 깔끔하게 떼어내요",
         url: "https://link.coupang.com/a/jBAbJRY6zk",
-        image: null
+        image: null,
+        platform: "coupang"
       },
       {
         no: "01",
@@ -177,7 +207,8 @@
         sub: "",
         desc: "매일 쓰는 필수 소모품, 넉넉한 대용량 실속 구성",
         url: "https://link.coupang.com/a/jAcsy9YrG8",
-        image: null
+        image: null,
+        platform: "coupang"
       }
     ];
   </script>
@@ -191,9 +222,9 @@
       <p class="tagline">포메 구름이의 일상 &amp; 실사용 강아지 꿀템 기록 ☁️🐾</p>
     </header>
 
-    <aside class="disclosure" role="note" aria-label="쿠팡 파트너스 대가성 안내">
+    <aside class="disclosure" role="note" aria-label="쿠팡 파트너스 및 네이버 쇼핑 커넥트 대가성 안내">
       <span class="disclosure-tag">광고 안내</span>
-      <p>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p>이 페이지는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     </aside>
 
     <main>
@@ -223,7 +254,8 @@
           <span class="sns-ico ico-tt" aria-hidden="true">♪</span>틱톡
         </a>
       </nav>
-      <p class="foot-note">상품 가격과 재고는 쿠팡 페이지에서 확인하실 수 있어요.<br>ⓒ 구름픽 · 쿠팡 파트너스 전용 링크 모음</p>
+      <p class="foot-disclosure">이 페이지는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p class="foot-note">상품 가격과 재고는 판매처 페이지에서 확인하실 수 있어요.<br>ⓒ 구름픽 · 쿠팡 파트너스 · 네이버 쇼핑 커넥트 링크 모음</p>
     </footer>
   </div>
 
@@ -239,23 +271,29 @@
 
     function renderItems(items) {
       document.getElementById("itemList").innerHTML = items.map(function (it, i) {
+        var isNaver = it.platform === "naver";
+        var platformName = isNaver ? "네이버" : "쿠팡";
+        var platformClass = isNaver ? "platform-naver" : "platform-coupang";
         var thumb = it.image
           ? '<img src="' + esc(it.image) + '" alt="' + esc(it.imageAlt || it.title) + '" loading="' + (i === 0 ? "eager" : "lazy") + '" class="fit-' + esc(it.imageFit || "cover") + '">'
           : PAW_SVG;
         return (
-          '<a class="item-card" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(it.title) + ' 쿠팡에서 보기">' +
+          '<a class="item-card" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-platform="' + (isNaver ? "naver" : "coupang") + '" aria-label="' + esc(it.title) + ' ' + platformName + '에서 보기">' +
             '<div class="item-top">' +
               '<div class="thumb' + (it.image ? "" : " is-placeholder") + '">' +
                 '<span class="num">#' + esc(it.no) + '</span>' + thumb +
               '</div>' +
               '<div class="item-info">' +
-                (i === 0 ? '<span class="new-chip">NEW</span>' : '') +
+                '<div class="chip-row">' +
+                  (i === 0 ? '<span class="new-chip">NEW</span>' : '') +
+                  '<span class="platform-chip ' + platformClass + '">' + platformName + '</span>' +
+                '</div>' +
                 '<h3 class="item-title">' + esc(it.title) + '</h3>' +
                 (it.sub ? '<p class="item-sub">' + esc(it.sub) + '</p>' : '') +
                 '<p class="item-desc">' + esc(it.desc) + '</p>' +
               '</div>' +
             '</div>' +
-            '<div class="cta"><span>쿠팡에서 가격 보기</span>' + ARROW_SVG + '</div>' +
+            '<div class="cta' + (isNaver ? " cta-naver" : "") + '"><span>' + platformName + '에서 가격 보기</span>' + ARROW_SVG + '</div>' +
           '</a>'
         );
       }).join("");
