@@ -131,6 +131,35 @@
     .ico-th { background: #161616; font-size: 13px; }
     .ico-fb { background: #1877F2; font-family: Georgia, "Times New Roman", serif; font-size: 13px; }
     .ico-tt { background: #161616; font-size: 13px; }
+
+    /* ── 공식 채널 (카카오톡·네이버 크리에이터샵) ── */
+    .channel-title { margin: 22px 0 10px; }
+    .channels { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .channel-btn {
+      flex: 1 1 160px; min-width: 0; display: flex; align-items: center; gap: 9px;
+      min-height: 56px; padding: 9px 12px; border-radius: 16px;
+      text-decoration: none; text-align: left;
+      transition: transform .15s ease;
+    }
+    .channel-btn:active { transform: scale(.985); }
+    .ch-ico {
+      flex: none; width: 34px; height: 34px; border-radius: 11px;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .ch-ico svg { width: 19px; height: 19px; display: block; }
+    .ch-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+    .ch-name { font-size: 11px; font-weight: 700; letter-spacing: -0.01em; opacity: .82; word-break: keep-all; }
+    .ch-brand { margin-top: 1px; font-size: 15px; font-weight: 800; letter-spacing: -0.02em; }
+    .channel-kakao {
+      background: #FEE500; color: #3B1E1E; border: 1px solid #F2D900;
+      box-shadow: 0 5px 14px rgba(210, 170, 0, .20);
+    }
+    .channel-kakao .ch-ico { background: #3B1E1E; color: #FEE500; }
+    .channel-naver {
+      background: linear-gradient(135deg, #04C15A 0%, #02A94C 100%); color: #fff; border: 1px solid #02B350;
+      box-shadow: 0 5px 14px rgba(2, 169, 76, .24);
+    }
+    .channel-naver .ch-ico { background: #fff; color: #03C75A; }
     .foot-disclosure {
       margin: 16px 0 0; padding: 8px 10px; border-radius: 12px; background: #FFF4D9; border: 1px solid #F4DBA8;
       font-size: 11.5px; color: #6E4B16; font-weight: 600; line-height: 1.5; word-break: keep-all;
@@ -252,6 +281,24 @@
         </a>
         <a class="sns-btn" href="https://www.tiktok.com/@my.cloudpick" target="_blank" rel="noopener noreferrer" aria-label="틱톡 구름픽">
           <span class="sns-ico ico-tt" aria-hidden="true">♪</span>틱톡
+        </a>
+      </nav>
+
+      <p class="follow-title channel-title">구름픽 공식 채널</p>
+      <nav class="channels" aria-label="구름픽 공식 채널">
+        <a class="channel-btn channel-kakao" href="https://pf.kakao.com/_KJUDX" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 채널 구름픽">
+          <span class="ch-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4C7.03 4 3 7.06 3 10.83c0 2.42 1.61 4.54 4.03 5.82-.17 1-.6 2.55-.67 2.93-.09.47.17.46.37.33.16-.1 2.47-1.68 3.48-2.36.58.08 1.18.13 1.79.13 4.97 0 9-3.06 9-6.85S16.97 4 12 4z"/></svg></span>
+          <span class="ch-text">
+            <span class="ch-name">카카오톡 채널</span>
+            <span class="ch-brand">구름픽</span>
+          </span>
+        </a>
+        <a class="channel-btn channel-naver" href="https://cshop.naver.com/my_cloudpick" target="_blank" rel="noopener noreferrer" aria-label="네이버 크리에이터샵 구름픽">
+          <span class="ch-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.4 8.6h13.2l-1 11.4H6.4z"/><path d="M8.8 8.6V7a3.2 3.2 0 0 1 6.4 0v1.6"/></svg></span>
+          <span class="ch-text">
+            <span class="ch-name">네이버 크리에이터샵</span>
+            <span class="ch-brand">구름픽</span>
+          </span>
         </a>
       </nav>
       <p class="foot-disclosure">이 페이지는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
