@@ -11,6 +11,7 @@
 |---|---|
 | `index.html` | 단일 HTML 페이지 (CSS·JS·`ITEMS` 상품 배열 모두 인라인) |
 | `assets/logo.png` | 구름픽 로고 (320×320) |
+| `assets/item-06.jpg` | `#06` 리스펫랩 포우 케어 에센스 제품 사진 (쿠팡 상품 이미지) |
 | `assets/item-05.jpg` | `#05` 펫토리아 롤리팝 스팀브러쉬 제품 사진 |
 | `assets/item-04.jpg` | `#04` FELIV 스팀 살균 브러쉬 제품 사진 |
 | `assets/item-03.png` | `#03` 넥워머 패딩 — 구름이 산책 컷 (540×960) |
@@ -44,10 +45,11 @@ git add -A && git commit -m "상품 #06 추가" && git push origin main gh-pages
 
 - 맨 위 항목(index 0)에는 `NEW` 배지가 자동으로 붙고, 개수 표시(`총 N개`)도 자동 계산됩니다.
 
-## 포함된 링크 (검증: 2026-12-22, 쿠팡 파트너스 `AF1051167`)
+## 포함된 링크 (검증: 2026-12-23, 쿠팡 파트너스 `AF1051167`)
 
 | 번호 | 상품 | 링크 |
 |---|---|---|
+| #06 | 리스펫랩 반려동물 포우 케어 에센스 (75ml) | https://link.coupang.com/a/jIos4GQqRM |
 | #05 | 펫토리아 롤리팝 스팀브러쉬 (원터치) | https://naver.me/FHOavghX |
 | #04 | FELIV 스팀 살균 브러쉬 | https://link.coupang.com/a/jEV9oomC16 |
 | #03 | 강아지 넥워머 패딩 | https://link.coupang.com/a/jDuOIR3rqK |
@@ -60,3 +62,34 @@ git add -A && git commit -m "상품 #06 추가" && git push origin main gh-pages
   - 네이버 크리에이터샵 `구름픽` — https://cshop.naver.com/my_cloudpick
 
 > 이 페이지는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+
+## 최신 게시 현황 (2026-12-23)
+
+가격·할인율 등 확정 금액 문구는 허브와 6개 채널 게시물 모두에서 제거하고 **"최신 가격과 혜택은 링크에서 확인하세요"**로 안내합니다.
+
+### `#05` 펫토리아 롤리팝 스팀브러쉬 `v7` — 6개 채널 교체 완료
+
+| 채널 | 게시 URL |
+|---|---|
+| YouTube Shorts | https://www.youtube.com/shorts/NyRKXyL3910 |
+| TikTok | https://www.tiktok.com/@my.cloudpick/video/7722461540611394836 |
+| Instagram Reels | https://www.instagram.com/reel/DhSipyxs-GQ/ |
+| Threads 1/2 | https://www.threads.com/@my.cloudpick/post/DhSi3cQEqnG |
+| Threads 고정 답글 2/2 | https://www.threads.com/@my.cloudpick/post/DhSi8FIEaMA |
+| Facebook Reels | https://www.facebook.com/reel/1074480792339851 |
+| 카카오톡 채널 카드형 소식 | https://pf.kakao.com/_KJUDX/contents/posts/115718865 |
+
+### `#06` 리스펫랩 포우 케어 에센스 `v2` — 6개 채널 신규 게시 완료
+
+| 채널 | 게시 URL |
+|---|---|
+| YouTube Shorts | https://www.youtube.com/shorts/oJ2NY3JWUX4 |
+| TikTok | https://www.tiktok.com/@my.cloudpick/video/7722445945425743124 |
+| Instagram Reels | https://www.instagram.com/reel/DhScODPMrVn/ |
+| Threads 1/2 | https://www.threads.com/@my.cloudpick/post/DhScaF0kmBx |
+| Threads 고정 답글 2/2 | https://www.threads.com/@my.cloudpick/post/DhSceCMFn3s |
+| Facebook Reels | https://www.facebook.com/reel/1971805593784054 |
+| 카카오톡 채널 카드형 소식 | https://pf.kakao.com/_KJUDX/contents/posts/115718341 |
+
+- `#06` 쿠팡 파트너스 링크 `https://link.coupang.com/a/jIos4GQqRM` → 상품 `6942733587` · `lptag=AF1051167` 확인
+- 증빙: `deliverables/2026-12-23-05-v7-교체-업로드/README.md` · `deliverables/2026-12-23-06-리스펫랩-v2-업로드/README.md`
