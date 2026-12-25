@@ -65,9 +65,24 @@ git add -A && git commit -m "상품 #06 추가" && git push origin main gh-pages
 
 > 이 페이지는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
 
-## 최신 게시 현황 (2026-12-23)
+## 최신 게시 현황 (2026-12-25)
 
 가격·할인율 등 확정 금액 문구는 허브와 6개 채널 게시물 모두에서 제거하고 **"최신 가격과 혜택은 링크에서 확인하세요"**로 안내합니다.
+
+### `#07` 펫트리움 쇽쏙 강아지 노즈워크 매트 (M) `v6` — 6개 채널 신규 게시 완료
+
+| 채널 | 게시 URL |
+|---|---|
+| YouTube Shorts | https://www.youtube.com/shorts/w0ym8P7udaE |
+| TikTok | https://www.tiktok.com/@my.cloudpick/video/7723213504160779540 |
+| Instagram Reels | https://www.instagram.com/reel/DhXwpR7sADa/ |
+| Threads 1/2 | https://www.threads.com/@my.cloudpick/post/DhXw28nEreD |
+| Threads 고정 답글 2/2 | https://www.threads.com/@my.cloudpick/post/DhXw-a2Et1W |
+| Facebook Reels | https://www.facebook.com/reel/2436929620179928 |
+| 카카오톡 채널 카드형 소식 | https://pf.kakao.com/_KJUDX/contents/posts/115744011 |
+
+- `#07` 쿠팡 파트너스 링크 `https://link.coupang.com/a/jLy1HB6sF2` → 상품 `8284668641` · `itemId=15533122810` · `lptag=AF1051167` 확인
+- 증빙: `deliverables/2026-12-25-07-펫트리움-업로드결과/README.md`
 
 ### `#05` 펫토리아 롤리팝 스팀브러쉬 `v7` — 6개 채널 교체 완료
 
