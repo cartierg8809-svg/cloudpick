@@ -11,6 +11,7 @@
 |---|---|
 | `index.html` | 단일 HTML 페이지 (CSS·JS·`ITEMS` 상품 배열 모두 인라인) |
 | `assets/logo.png` | 구름픽 로고 (320×320) |
+| `assets/item-07.jpg` | `#07` 펫트리움 쇽쏙 강아지 노즈워크 매트 제품 사진 (750×750) |
 | `assets/item-06.jpg` | `#06` 리스펫랩 포우 케어 에센스 제품 사진 (쿠팡 상품 이미지) |
 | `assets/item-05.jpg` | `#05` 펫토리아 롤리팝 스팀브러쉬 제품 사진 |
 | `assets/item-04.jpg` | `#04` FELIV 스팀 살균 브러쉬 제품 사진 |
@@ -45,10 +46,11 @@ git add -A && git commit -m "상품 #06 추가" && git push origin main gh-pages
 
 - 맨 위 항목(index 0)에는 `NEW` 배지가 자동으로 붙고, 개수 표시(`총 N개`)도 자동 계산됩니다.
 
-## 포함된 링크 (검증: 2026-12-23, 쿠팡 파트너스 `AF1051167`)
+## 포함된 링크 (검증: 2026-12-25, 쿠팡 파트너스 `AF1051167`)
 
 | 번호 | 상품 | 링크 |
 |---|---|---|
+| #07 | 펫트리움 쇽쏙 강아지 노즈워크 매트 (M) | https://link.coupang.com/a/jLy1HB6sF2 |
 | #06 | 리스펫랩 반려동물 포우 케어 에센스 (75ml) | https://link.coupang.com/a/jIos4GQqRM |
 | #05 | 펫토리아 롤리팝 스팀브러쉬 (원터치) | https://naver.me/FHOavghX |
 | #04 | FELIV 스팀 살균 브러쉬 | https://link.coupang.com/a/jEV9oomC16 |
